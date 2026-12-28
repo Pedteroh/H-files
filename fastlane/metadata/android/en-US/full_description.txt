@@ -1,0 +1,5 @@
+H Files is a file manager for Android, 100% offline: the app has no internet permission, no account, no ads and no tracking.
+
+Features: browse your phone's folders, search, recents, favorites and pinned items, a real trash bin with restore, copy/move/rename/delete with confirmation, undo the last action, compress and extract ZIP and 7z (with optional password), extract tar/tar.gz, built-in viewer for photos, videos, audio, text, PDF and HTML, storage analysis, light/dark themes following your phone, and a liquid-glass look.
+
+To work as a complete file manager, H Files asks for all-files access, granted by you in Android Settings. With no internet, nothing ever leaves the device.

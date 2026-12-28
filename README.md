@@ -1,63 +1,63 @@
 <div align="center">
 
-<img src="logo.svg" width="120" alt="Logo do H Files">
+<img src="logo.svg" width="120" alt="H Files logo">
 
 # H Files
 
-**Gerenciador de arquivos para Android, 100% offline, leve e sem rastreio.**
+**A file manager for Android — 100% offline, lightweight and tracker-free.**
 
-![Licença GPL-3.0](https://img.shields.io/badge/licen%C3%A7a-GPL--3.0-blue)
+![License GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)
 ![Android](https://img.shields.io/badge/Android-8.0%2B-green)
-![Sem internet](https://img.shields.io/badge/sem%20internet-offline-orange)
-![Sem rastreio](https://img.shields.io/badge/sem%20rastreio-privacidade-brightgreen)
+![No internet](https://img.shields.io/badge/no%20internet-offline-orange)
+![No tracking](https://img.shields.io/badge/no%20tracking-privacy-brightgreen)
 
 </div>
 
 ---
 
-O **H Files** é um gerenciador de arquivos completo para Android que funciona **sem internet**: o aplicativo não tem permissão de rede, não tem conta, não tem anúncios e não rastreia você. Seus arquivos ficam só no seu celular.
+**H Files** is a complete file manager for Android that works **without internet**: the app has no network permission, no account, no ads and no tracking. Your files stay on your phone, and only on your phone.
 
-## ✨ Recursos
+## ✨ Features
 
-- 📁 Navegar pelas pastas do celular, com busca, recentes, favoritos e fixados
-- 🗑️ Lixeira de verdade, com restauração
-- ✂️ Copiar, mover, renomear e excluir (sempre com confirmação)
-- ↩️ Desfazer a última ação
-- 🗜️ Compactar e extrair **ZIP** e **7z**, com senha opcional
-- 📦 Extrair **tar** e **tar.gz**
-- 👁️ Visualizador interno de foto, vídeo, áudio, texto, PDF e HTML
-- 📊 Análise de armazenamento, mostrando o que ocupa espaço de verdade
-- 🌓 Tema claro e escuro seguindo o tema do celular
-- 🫧 Visual em vidro líquido, com barra inferior em pílula que acompanha o dedo
+- 📁 Browse your phone's folders, with search, recents, favorites and pinned items
+- 🗑️ A real trash bin, with restore
+- ✂️ Copy, move, rename and delete (always with confirmation)
+- ↩️ Undo the last action
+- 🗜️ Compress and extract **ZIP** and **7z**, with optional password
+- 📦 Extract **tar** and **tar.gz**
+- 👁️ Built-in viewer for photos, videos, audio, text, PDF and HTML
+- 📊 Storage analysis, showing what really takes up space
+- 🌓 Light and dark themes following your phone's theme
+- 🫧 Liquid-glass look, with a bottom pill bar that follows your finger
 
-## 🔒 Privacidade
+## 🔒 Privacy
 
-- **Sem permissão de INTERNET** no manifesto: o Android impede o aplicativo de acessar a rede.
-- Sem conta, sem anúncios, sem rastreio, sem coleta de dados.
-- Para funcionar como gerenciador completo, o H Files pede o **acesso a todos os arquivos**, concedido por você nas Configurações do Android. Sem internet, nada sai do aparelho.
+- **No INTERNET permission** in the manifest: Android itself blocks the app from accessing the network.
+- No account, no ads, no tracking, no data collection.
+- To work as a complete file manager, H Files asks for **all-files access**, granted by you in Android Settings. With no internet, nothing ever leaves the device.
 
-## 📲 Como instalar
+## 📲 How to install
 
-Por enquanto, a instalação é pelo APK por fora das lojas:
+For now, installation is via APK, outside the app stores:
 
-1. Baixe o APK mais recente na aba **Releases** deste repositório (versão atual: **v2.9**).
-2. Permita a instalação de aplicativos de fontes desconhecidas, se o Android pedir.
-3. Instale e conceda o acesso a todos os arquivos quando o aplicativo pedir.
+1. Download the latest APK from the **Releases** tab of this repository (current version: **v2.9**).
+2. Allow installing apps from unknown sources if Android asks.
+3. Install it and grant all-files access when the app asks.
 
-> A publicação no F-Droid está nos planos. Quando entrar, a instalação e as atualizações serão por lá.
+> Publishing on F-Droid is planned. Once it's there, installs and updates will come from F-Droid.
 
-**SHA-256 do APK v2.9:** `11e4354f4bcfccd33524d0e8f26b26fb8b4205f073329f518ca2b9941d4911d7`
+**SHA-256 of the v2.9 APK:** `11e4354f4bcfccd33524d0e8f26b26fb8b4205f073329f518ca2b9941d4911d7`
 
-## 🛠️ Como compilar
+## 🛠️ How to build
 
-Requer **JDK 17** e **Android SDK** (platform 34). Com Gradle:
+Requires **JDK 17** and the **Android SDK** (platform 34). With Gradle:
 
 ```bash
 gradle assembleRelease
 ```
 
-O APK de release sai sem assinatura; assine com a sua chave para distribuir.
+The release APK comes out unsigned; sign it with your own key to distribute it.
 
-## 📄 Licença
+## 📄 License
 
-Este projeto é livre, sob a licença [GPL-3.0](LICENSE). Você pode usar, estudar, modificar e compartilhar, mantendo a mesma licença.
+This project is free software under the [GPL-3.0](LICENSE) license. You may use, study, modify and share it, keeping the same license.
