@@ -1,0 +1,11 @@
+private/
+*.keystore
+*.jks
+signing.properties
+signing.env
+local.properties
+build/
+app/build/
+.gradle/
+*.apk
+*.aab

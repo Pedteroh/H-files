@@ -1,0 +1,33 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'br.com.pedro.arquivos'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'br.com.pedro.arquivos'
+        minSdk 26
+        targetSdk 34
+        versionCode 11
+        versionName '2.9'
+    }
+    sourceSets { main {
+        manifest.srcFile '../AndroidManifest.xml'
+        java.srcDirs = ['../src']
+        assets.srcDirs = ['../assets']
+        res.srcDirs = ['../res']
+    } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+
+dependencies {
+    implementation 'org.apache.commons:commons-compress:1.27.1'
+    implementation 'org.tukaani:xz:1.10'
+    implementation 'net.lingala.zip4j:zip4j:2.11.5'
+    implementation 'commons-io:commons-io:2.16.1'
+    implementation 'org.apache.commons:commons-lang3:3.17.0'
+    implementation 'org.slf4j:slf4j-api:2.0.16'
+    // ATENÇÃO F-Droid: junrar usa a licença UnRAR (não é FLOSS).
+    // Para o F-Droid, remover esta dependência e o suporte a RAR,
+    // ou trocar por uma biblioteca livre. Ver FDROID.md.
+    implementation 'com.github.junrar:junrar:7.5.5'
+}

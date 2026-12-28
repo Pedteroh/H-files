@@ -1,0 +1,3 @@
+// Build para publicação (F-Droid compila a partir do código-fonte).
+// Estrutura plana do projeto original, sem mover arquivos.
+plugins { id 'com.android.application' version '8.7.3' apply false }

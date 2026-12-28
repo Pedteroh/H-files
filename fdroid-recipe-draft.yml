@@ -1,0 +1,26 @@
+# Rascunho de receita para fdroiddata (metadata/br.com.pedro.arquivos.yml)
+# NÃO submeter sem resolver os pontos em FDROID.md.
+Categories:
+  - System
+License: GPL-3.0-only
+AuthorName: Pedro
+SourceCode: https://github.com/Pedteroh/h-files
+IssueTracker: https://github.com/Pedteroh/h-files/issues
+
+AutoName: H Files
+
+RepoType: git
+Repo: https://github.com/Pedteroh/h-files.git
+
+Builds:
+  - versionName: '2.9'
+    versionCode: 11
+    commit: v2.9
+    subdir: app
+    gradle:
+      - yes
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: '2.9'
+CurrentVersionCode: 11
