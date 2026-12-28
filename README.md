@@ -40,11 +40,13 @@ O **H Files** é um gerenciador de arquivos completo para Android que funciona *
 
 Por enquanto, a instalação é pelo APK por fora das lojas:
 
-1. Baixe o APK mais recente.
+1. Baixe o APK mais recente na aba **Releases** deste repositório (versão atual: **v2.9**).
 2. Permita a instalação de aplicativos de fontes desconhecidas, se o Android pedir.
 3. Instale e conceda o acesso a todos os arquivos quando o aplicativo pedir.
 
 > A publicação no F-Droid está nos planos. Quando entrar, a instalação e as atualizações serão por lá.
+
+**SHA-256 do APK v2.9:** `11e4354f4bcfccd33524d0e8f26b26fb8b4205f073329f518ca2b9941d4911d7`
 
 ## 🛠️ Como compilar
 
